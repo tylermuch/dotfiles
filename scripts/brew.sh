@@ -26,7 +26,8 @@ brew install ssh-copy-id                 `# Copy ssh public key to remote system
              rsync                       `# Rsync` \
              stow                        `# Symlink farm manager` \
              font-roboto-mono-nerd-font  `# RobotoMono Nerd Font` \
-             ghostty                     `# Ghostty terminal emulator`
+             ghostty                     `# Ghostty terminal emulator` \
+             libqalculate                `# qalc command line calculator`
 
 mkdir ~/bin
 ln -sf "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" $HOME/bin/subl

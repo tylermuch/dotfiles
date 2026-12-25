@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<QALCULATE version="5.13.1">
+  <category>
+    <title>EE</title>
+    <function>
+      <names>r2s</names>
+      <expression>1/(nounit(\x) ohm)</expression>
+    </function>
+    <function>
+      <names>r_par</names>
+      <expression>(1/total(nounit(\x).^-1))*ohm</expression>
+      <argument type="vector" index="1"/>
+    </function>
+    <function>
+      <names>r_series</names>
+      <expression>total(nounit(\x))*ohm</expression>
+      <argument type="vector" index="1"/>
+    </function>
+    <function>
+      <names>c_par</names>
+      <expression>total(nounit(\x))*F</expression>
+      <argument type="vector" index="1"/>
+    </function>
+    <function>
+      <names>c_series</names>
+      <expression>(1/total(nounit(\x).^-1))*F</expression>
+      <argument type="vector" index="1"/>
+    </function>
+  </category>
+</QALCULATE>
